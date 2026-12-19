@@ -2432,8 +2432,8 @@
    "single": {
     "root_lb": 10283388,
     "best_lb": 10289863,
-    "best_ub": 10344180,
-    "gap": 0.53,
+    "best_ub": 10342440,
+    "gap": 0.51,
     "duties": 176,
     "holder": {
      "name": "NirnayAI",
@@ -2441,8 +2441,8 @@
      "affiliation": "NirnayAI Solutions, India",
      "method": "Column generation on the set covering model with exact labelling pricing and a diving heuristic; then a large neighbourhood search: part of the duties is freed and solved again by column generation and by an integer programme over reduced-cost-filtered columns. Open-source HiGHS, on a laptop."
     },
-    "date": "2026-12-19T04:31:47Z",
-    "issue": 342
+    "date": "2026-12-19T05:19:11Z",
+    "issue": 349
    },
    "multi": {
     "root_lb": 9408259,
@@ -3412,6 +3412,22 @@
   }
  ],
  "history": [
+  {
+   "instance": "s14_t1755",
+   "variant": "single",
+   "previous_ub": 10344180,
+   "new_ub": 10342440,
+   "best_lb": 10289863,
+   "duties": 176,
+   "holder": {
+    "name": "NirnayAI",
+    "github": "AmanNirnay",
+    "affiliation": "NirnayAI Solutions, India",
+    "method": "Column generation on the set covering model with exact labelling pricing and a diving heuristic; then a large neighbourhood search: part of the duties is freed and solved again by column generation and by an integer programme over reduced-cost-filtered columns. Open-source HiGHS, on a laptop."
+   },
+   "date": "2026-12-19T05:19:11Z",
+   "issue": 349
+  },
   {
    "instance": "s10_t1014",
    "variant": "single",
@@ -8431,5 +8447,5 @@
    "issue": 2
   }
  ],
- "updated": "2026-12-19T05:18:33Z"
+ "updated": "2026-12-19T05:19:11Z"
 }
