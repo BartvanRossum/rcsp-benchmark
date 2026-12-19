@@ -1288,15 +1288,17 @@
    "single": {
     "root_lb": 3958744,
     "best_lb": 3968197,
-    "best_ub": 3983640,
-    "gap": 0.39,
+    "best_ub": 3982920,
+    "gap": 0.37,
     "duties": 68,
     "holder": {
-     "name": "Bart",
-     "github": "BartvanRossum"
+     "name": "NirnayAI",
+     "github": "AmanNirnay",
+     "affiliation": "NirnayAI Solutions, India",
+     "method": "Column generation on the set covering model with exact labelling pricing; then a diving heuristic, an integer programme over the generated columns and repeated fix-and-dive rounds. Open-source HiGHS, one thread, 4 minutes on a laptop."
     },
-    "date": "2026-11-03T14:23:07Z",
-    "issue": 57
+    "date": "2026-12-19T02:35:24Z",
+    "issue": 340
    },
    "multi": {
     "root_lb": 3657380,
@@ -3396,6 +3398,22 @@
   }
  ],
  "history": [
+  {
+   "instance": "s7_t738",
+   "variant": "single",
+   "previous_ub": 3983640,
+   "new_ub": 3982920,
+   "best_lb": 3968197,
+   "duties": 68,
+   "holder": {
+    "name": "NirnayAI",
+    "github": "AmanNirnay",
+    "affiliation": "NirnayAI Solutions, India",
+    "method": "Column generation on the set covering model with exact labelling pricing; then a diving heuristic, an integer programme over the generated columns and repeated fix-and-dive rounds. Open-source HiGHS, one thread, 4 minutes on a laptop."
+   },
+   "date": "2026-12-19T02:35:24Z",
+   "issue": 340
+  },
   {
    "instance": "s9_t784",
    "variant": "multi",
@@ -8271,5 +8289,5 @@
    "issue": 2
   }
  ],
- "updated": "2026-11-09T15:00:09Z"
+ "updated": "2026-12-19T02:35:24Z"
 }
