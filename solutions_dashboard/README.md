@@ -523,8 +523,8 @@ The file format is described in [`solutions/README.md`](../solutions/README.md).
 <td align="right">72</td>
 <td align="right">3,736,804</td>
 <td align="right">3,739,828</td>
-<td align="right">3,746,820</td>
-<td align="right">0.19</td>
+<td align="right">3,746,340</td>
+<td align="right">0.17</td>
 <td align="right">65</td>
 </tr>
 <tr>
