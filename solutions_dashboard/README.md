@@ -406,8 +406,8 @@ The file format is described in [`solutions/README.md`](../solutions/README.md).
 <td align="right">46</td>
 <td align="right">2,558,366</td>
 <td align="right">2,559,996</td>
-<td align="right">2,560,920</td>
-<td align="right">0.04</td>
+<td align="right">2,560,740</td>
+<td align="right">0.03</td>
 <td align="right">46</td>
 </tr>
 <tr>
