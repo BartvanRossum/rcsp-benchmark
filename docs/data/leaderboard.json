@@ -3321,15 +3321,15 @@
    "single": {
     "root_lb": 15799233,
     "best_lb": 15802963,
-    "best_ub": 15854040,
+    "best_ub": 15853500,
     "gap": 0.32,
     "duties": 274,
     "holder": {
-     "name": "Bart",
-     "github": "BartvanRossum"
+     "name": "YBaumann",
+     "github": "YBaumann"
     },
-    "date": "2026-11-03T17:51:37Z",
-    "issue": 192
+    "date": "2026-12-29T17:40:00Z",
+    "issue": 357
    },
    "multi": {
     "root_lb": 13605974,
@@ -3413,6 +3413,20 @@
   }
  ],
  "history": [
+  {
+   "instance": "s20_t2668",
+   "variant": "single",
+   "previous_ub": 15854040,
+   "new_ub": 15853500,
+   "best_lb": 15802963,
+   "duties": 274,
+   "holder": {
+    "name": "YBaumann",
+    "github": "YBaumann"
+   },
+   "date": "2026-12-29T17:40:00Z",
+   "issue": 357
+  },
   {
    "instance": "s20_t2921",
    "variant": "single",
@@ -8553,5 +8567,5 @@
    "issue": 2
   }
  ],
- "updated": "2026-12-29T17:39:50Z"
+ "updated": "2026-12-29T17:40:00Z"
 }
