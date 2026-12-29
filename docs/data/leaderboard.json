@@ -1289,17 +1289,16 @@
    "single": {
     "root_lb": 3958744,
     "best_lb": 3968197,
-    "best_ub": 3982920,
-    "gap": 0.37,
+    "best_ub": 3982440,
+    "gap": 0.36,
     "duties": 68,
     "holder": {
-     "name": "NirnayAI",
-     "github": "AmanNirnay",
-     "affiliation": "NirnayAI Solutions, India",
-     "method": "Column generation on the set covering model with exact labelling pricing; then a diving heuristic, an integer programme over the generated columns and repeated fix-and-dive rounds. Open-source HiGHS, one thread, 4 minutes on a laptop."
+     "name": "RadarAI",
+     "github": "yangyuwen-bri",
+     "method": "AI-generated from scratch via break-arc dynamic programming, HiGHS column generation and LP diving. Repaired groups by time and fractional task overlap at fixed duty count. Verified with checker.jar."
     },
-    "date": "2026-12-19T02:35:24Z",
-    "issue": 340
+    "date": "2026-12-29T15:43:04Z",
+    "issue": 353
    },
    "multi": {
     "root_lb": 3657380,
@@ -3413,6 +3412,21 @@
   }
  ],
  "history": [
+  {
+   "instance": "s7_t738",
+   "variant": "single",
+   "previous_ub": 3982920,
+   "new_ub": 3982440,
+   "best_lb": 3968197,
+   "duties": 68,
+   "holder": {
+    "name": "RadarAI",
+    "github": "yangyuwen-bri",
+    "method": "AI-generated from scratch via break-arc dynamic programming, HiGHS column generation and LP diving. Repaired groups by time and fractional task overlap at fixed duty count. Verified with checker.jar."
+   },
+   "date": "2026-12-29T15:43:04Z",
+   "issue": 353
+  },
   {
    "instance": "s6_t521",
    "variant": "single",
@@ -8495,5 +8509,5 @@
    "issue": 2
   }
  ],
- "updated": "2026-12-29T15:04:10Z"
+ "updated": "2026-12-29T15:43:04Z"
 }
