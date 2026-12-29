@@ -1492,17 +1492,16 @@
    "single": {
     "root_lb": 4373174,
     "best_lb": 4384561,
-    "best_ub": 4401300,
+    "best_ub": 4401120,
     "gap": 0.38,
     "duties": 77,
     "holder": {
-     "name": "NirnayAI",
-     "github": "AmanNirnay",
-     "affiliation": "NirnayAI Solutions, India",
-     "method": "Column generation on the set covering model with exact labelling pricing; then a diving heuristic, an integer programme over the generated columns and repeated fix-and-dive rounds. Open-source HiGHS, one thread, 4 minutes on a laptop."
+     "name": "RadarAI",
+     "github": "yangyuwen-bri",
+     "method": "AI-generated via break-arc DP and HiGHS column generation. Repriced local schedules with random retention rewards, grouped overlapping fractional replacements and repaired fixed-size groups using LP and CP-SAT. Verified with checker.jar."
     },
-    "date": "2026-12-19T02:36:27Z",
-    "issue": 341
+    "date": "2026-12-29T18:58:45Z",
+    "issue": 359
    },
    "multi": {
     "root_lb": 4054312,
@@ -3412,6 +3411,21 @@
   }
  ],
  "history": [
+  {
+   "instance": "s9_t773",
+   "variant": "single",
+   "previous_ub": 4401300,
+   "new_ub": 4401120,
+   "best_lb": 4384561,
+   "duties": 77,
+   "holder": {
+    "name": "RadarAI",
+    "github": "yangyuwen-bri",
+    "method": "AI-generated via break-arc DP and HiGHS column generation. Repriced local schedules with random retention rewards, grouped overlapping fractional replacements and repaired fixed-size groups using LP and CP-SAT. Verified with checker.jar."
+   },
+   "date": "2026-12-29T18:58:45Z",
+   "issue": 359
+  },
   {
    "instance": "s14_t1755",
    "variant": "single",
@@ -8581,5 +8595,5 @@
    "issue": 2
   }
  ],
- "updated": "2026-12-29T18:54:54Z"
+ "updated": "2026-12-29T18:58:45Z"
 }
