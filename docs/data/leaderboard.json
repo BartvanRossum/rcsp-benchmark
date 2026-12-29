@@ -1936,15 +1936,16 @@
    "single": {
     "root_lb": 6781233,
     "best_lb": 6790106,
-    "best_ub": 6841860,
-    "gap": 0.76,
+    "best_ub": 6841320,
+    "gap": 0.75,
     "duties": 117,
     "holder": {
-     "name": "erwin-abbink-ns",
-     "github": "erwin-abbink-ns"
+     "name": "RadarAI",
+     "github": "yangyuwen-bri",
+     "method": "AI-generated from scratch using break-arc dynamic programming, HiGHS column generation and LP diving. Recombined valid duty segments with CP-SAT, then repaired groups at fixed duty count. Verified with checker.jar."
     },
-    "date": "2026-11-07T16:15:55Z",
-    "issue": 307
+    "date": "2026-12-29T16:51:23Z",
+    "issue": 354
    },
    "multi": {
     "root_lb": 6158369,
@@ -3412,6 +3413,21 @@
   }
  ],
  "history": [
+  {
+   "instance": "s11_t1151",
+   "variant": "single",
+   "previous_ub": 6841860,
+   "new_ub": 6841320,
+   "best_lb": 6790106,
+   "duties": 117,
+   "holder": {
+    "name": "RadarAI",
+    "github": "yangyuwen-bri",
+    "method": "AI-generated from scratch using break-arc dynamic programming, HiGHS column generation and LP diving. Recombined valid duty segments with CP-SAT, then repaired groups at fixed duty count. Verified with checker.jar."
+   },
+   "date": "2026-12-29T16:51:23Z",
+   "issue": 354
+  },
   {
    "instance": "s7_t738",
    "variant": "single",
@@ -8509,5 +8525,5 @@
    "issue": 2
   }
  ],
- "updated": "2026-12-29T15:43:04Z"
+ "updated": "2026-12-29T16:51:23Z"
 }
