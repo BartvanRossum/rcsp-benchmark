@@ -2,8 +2,8 @@
 
 A benchmark library of synthetic instances and best-known solutions for the **Railway Crew Scheduling Problem (RCSP)**, accompanying the paper:
 
-> B.T.C. van Rossum (2026). *Branch and Price for Railway Crew Scheduling: Benchmark Instances and Computational Study*.
-> [[arXiv:2606.10081]](https://arxiv.org/abs/2606.10081)
+> B.T.C. van Rossum (2027). *Branch and Price for Railway Crew Scheduling: Benchmark Instances and Computational Study*. Computers & Operations Research, 197, 107776.
+> [[doi:10.1016/j.cor.2026.107776]](https://doi.org/10.1016/j.cor.2026.107776) 
 
 ## Instance Overview
 
@@ -103,11 +103,14 @@ A GitHub Action runs `checker.jar` on the submission and replies on the issue wi
 If you use these instances in your research, please cite:
 
 ```
-@article{vanrossum2026rcsp,
+@article{vanrossum2027rcsp,
   author  = {van Rossum, B.T.C.},
   title   = {Branch and Price for Railway Crew Scheduling: Benchmark Instances and Computational Study},
-  note={Preprint: \url{https://arxiv.org/abs/2606.10081}},
-  year={2026},
+  journal = {Computers \& Operations Research},
+  volume  = {197},
+  pages   = {107776},
+  year    = {2027},
+  doi     = {10.1016/j.cor.2026.107776},
 }
 ```
 
