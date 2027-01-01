@@ -973,8 +973,8 @@ The file format is described in [`solutions/README.md`](../solutions/README.md).
 <td><code>s15_t1745</code></td>
 <td align="right">10,366,864</td>
 <td align="right">10,372,707</td>
-<td align="right">10,455,000</td>
-<td align="right">0.79</td>
+<td align="right">10,454,040</td>
+<td align="right">0.78</td>
 <td align="right">177</td>
 <td align="right">9,112,295</td>
 <td align="right">9,114,199</td>
