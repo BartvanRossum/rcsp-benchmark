@@ -778,8 +778,8 @@ The file format is described in [`solutions/README.md`](../solutions/README.md).
 <td><code>s12_t1049</code></td>
 <td align="right">6,878,240</td>
 <td align="right">6,889,604</td>
-<td align="right">6,947,400</td>
-<td align="right">0.83</td>
+<td align="right">6,942,900</td>
+<td align="right">0.77</td>
 <td align="right">119</td>
 <td align="right">5,718,836</td>
 <td align="right">5,722,722</td>
