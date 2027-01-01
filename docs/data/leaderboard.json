@@ -1939,16 +1939,17 @@
    "single": {
     "root_lb": 6781233,
     "best_lb": 6790106,
-    "best_ub": 6841320,
-    "gap": 0.75,
+    "best_ub": 6840720,
+    "gap": 0.74,
     "duties": 117,
     "holder": {
-     "name": "RadarAI",
-     "github": "yangyuwen-bri",
-     "method": "AI-generated from scratch using break-arc dynamic programming, HiGHS column generation and LP diving. Recombined valid duty segments with CP-SAT, then repaired groups at fixed duty count. Verified with checker.jar."
+     "name": "Kristiyan Andreev",
+     "github": "KrisA20",
+     "affiliation": "Bespokeworks",
+     "method": "Large neighbourhood search from the listed solution: 20 to 60 related duties are freed and solved again by exact column generation (break-arc dynamic programming), enumeration of all duties inside the gap and CP-SAT. HiGHS and OR-Tools, on a laptop."
     },
-    "date": "2026-12-29T16:51:23Z",
-    "issue": 354
+    "date": "2027-01-01T17:19:12Z",
+    "issue": 368
    },
    "multi": {
     "root_lb": 6158369,
@@ -3421,6 +3422,22 @@
   }
  ],
  "history": [
+  {
+   "instance": "s11_t1151",
+   "variant": "single",
+   "previous_ub": 6841320,
+   "new_ub": 6840720,
+   "best_lb": 6790106,
+   "duties": 117,
+   "holder": {
+    "name": "Kristiyan Andreev",
+    "github": "KrisA20",
+    "affiliation": "Bespokeworks",
+    "method": "Large neighbourhood search from the listed solution: 20 to 60 related duties are freed and solved again by exact column generation (break-arc dynamic programming), enumeration of all duties inside the gap and CP-SAT. HiGHS and OR-Tools, on a laptop."
+   },
+   "date": "2027-01-01T17:19:12Z",
+   "issue": 368
+  },
   {
    "instance": "s8_t628",
    "variant": "single",
@@ -8699,5 +8716,5 @@
    "issue": 2
   }
  ],
- "updated": "2027-01-01T17:19:03Z"
+ "updated": "2027-01-01T17:19:12Z"
 }
