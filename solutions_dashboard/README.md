@@ -1324,7 +1324,7 @@ The file format is described in [`solutions/README.md`](../solutions/README.md).
 <td><code>s20_t3016</code></td>
 <td align="right">16,181,075</td>
 <td align="right">16,184,454</td>
-<td align="right">16,264,020</td>
+<td align="right">16,263,660</td>
 <td align="right">0.49</td>
 <td align="right">277</td>
 <td align="right">14,703,742</td>
