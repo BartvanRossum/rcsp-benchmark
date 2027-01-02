@@ -2929,16 +2929,17 @@
    "single": {
     "root_lb": 14742098,
     "best_lb": 14748939,
-    "best_ub": 14892600,
-    "gap": 0.96,
+    "best_ub": 14890680,
+    "gap": 0.95,
     "duties": 255,
     "holder": {
-     "name": "Mustafa Toker",
-     "github": "7mtoker",
-     "method": "AI-assisted large neighbourhood search from the dashboard solution by erwin-abbink-ns (#303). Reoptimized 46 duties with break-arc pricing, column generation and HiGHS. Cost 14892600."
+     "name": "Kristiyan Andreev",
+     "github": "KrisA20",
+     "affiliation": "Bespokeworks",
+     "method": "Large neighbourhood search, started from the listed solution or from solutions of our own: 20 to 60 related duties are freed and solved again by exact column generation (break-arc dynamic programming), enumeration of all duties inside the gap and CP-SAT. HiGHS and OR-Tools, on a cloud machine."
     },
-    "date": "2027-01-02T10:29:09Z",
-    "issue": 375
+    "date": "2027-01-02T15:32:04Z",
+    "issue": 395
    },
    "multi": {
     "root_lb": 12606446,
@@ -3456,6 +3457,22 @@
   }
  ],
  "history": [
+  {
+   "instance": "s17_t2242",
+   "variant": "single",
+   "previous_ub": 14892600,
+   "new_ub": 14890680,
+   "best_lb": 14748939,
+   "duties": 255,
+   "holder": {
+    "name": "Kristiyan Andreev",
+    "github": "KrisA20",
+    "affiliation": "Bespokeworks",
+    "method": "Large neighbourhood search, started from the listed solution or from solutions of our own: 20 to 60 related duties are freed and solved again by exact column generation (break-arc dynamic programming), enumeration of all duties inside the gap and CP-SAT. HiGHS and OR-Tools, on a cloud machine."
+   },
+   "date": "2027-01-02T15:32:04Z",
+   "issue": 395
+  },
   {
    "instance": "s17_t1955",
    "variant": "single",
@@ -9149,5 +9166,5 @@
    "issue": 2
   }
  ],
- "updated": "2027-01-02T15:31:52Z"
+ "updated": "2027-01-02T15:32:04Z"
 }
