@@ -1807,17 +1807,17 @@
    "single": {
     "root_lb": 5784168,
     "best_lb": 5793198,
-    "best_ub": 5811900,
-    "gap": 0.32,
+    "best_ub": 5809860,
+    "gap": 0.29,
     "duties": 102,
     "holder": {
-     "name": "NirnayAI",
-     "github": "AmanNirnay",
-     "affiliation": "NirnayAI Solutions, India",
-     "method": "Column generation on the set covering model with exact labelling pricing and a diving heuristic; then a large neighbourhood search: part of the duties is freed and solved again by column generation and by an integer programme over reduced-cost-filtered columns. Open-source HiGHS, on a laptop."
+     "name": "Kristiyan Andreev",
+     "github": "KrisA20",
+     "affiliation": "Bespokeworks",
+     "method": "Large neighbourhood search, started from the listed solution or from solutions of our own: 20 to 60 related duties are freed and solved again by exact column generation (break-arc dynamic programming), enumeration of all duties inside the gap and CP-SAT. HiGHS and OR-Tools, on a cloud machine."
     },
-    "date": "2026-12-19T05:18:33Z",
-    "issue": 348
+    "date": "2027-01-02T15:31:23Z",
+    "issue": 386
    },
    "multi": {
     "root_lb": 5415092,
@@ -3445,6 +3445,22 @@
   }
  ],
  "history": [
+  {
+   "instance": "s10_t1014",
+   "variant": "single",
+   "previous_ub": 5811900,
+   "new_ub": 5809860,
+   "best_lb": 5793198,
+   "duties": 102,
+   "holder": {
+    "name": "Kristiyan Andreev",
+    "github": "KrisA20",
+    "affiliation": "Bespokeworks",
+    "method": "Large neighbourhood search, started from the listed solution or from solutions of our own: 20 to 60 related duties are freed and solved again by exact column generation (break-arc dynamic programming), enumeration of all duties inside the gap and CP-SAT. HiGHS and OR-Tools, on a cloud machine."
+   },
+   "date": "2027-01-02T15:31:23Z",
+   "issue": 386
+  },
   {
    "instance": "s10_t1088",
    "variant": "single",
@@ -9026,5 +9042,5 @@
    "issue": 2
   }
  ],
- "updated": "2027-01-02T15:31:16Z"
+ "updated": "2027-01-02T15:31:23Z"
 }
