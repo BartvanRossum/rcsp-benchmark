@@ -3132,15 +3132,17 @@
    "single": {
     "root_lb": 14810475,
     "best_lb": 14817684,
-    "best_ub": 14928720,
+    "best_ub": 14928420,
     "gap": 0.74,
     "duties": 253,
     "holder": {
-     "name": "Bart",
-     "github": "BartvanRossum"
+     "name": "Kristiyan Andreev",
+     "github": "KrisA20",
+     "affiliation": "Bespokeworks",
+     "method": "Large neighbourhood search, started from the listed solution or from solutions of our own: 20 to 60 related duties are freed and solved again by exact column generation (break-arc dynamic programming), enumeration of all duties inside the gap and CP-SAT. HiGHS and OR-Tools, on a cloud machine."
     },
-    "date": "2026-11-06T08:34:17Z",
-    "issue": 269
+    "date": "2027-01-02T07:46:40Z",
+    "issue": 374
    },
    "multi": {
     "root_lb": 12585061,
@@ -3426,6 +3428,22 @@
   }
  ],
  "history": [
+  {
+   "instance": "s19_t2315",
+   "variant": "single",
+   "previous_ub": 14928720,
+   "new_ub": 14928420,
+   "best_lb": 14817684,
+   "duties": 253,
+   "holder": {
+    "name": "Kristiyan Andreev",
+    "github": "KrisA20",
+    "affiliation": "Bespokeworks",
+    "method": "Large neighbourhood search, started from the listed solution or from solutions of our own: 20 to 60 related duties are freed and solved again by exact column generation (break-arc dynamic programming), enumeration of all duties inside the gap and CP-SAT. HiGHS and OR-Tools, on a cloud machine."
+   },
+   "date": "2027-01-02T07:46:40Z",
+   "issue": 374
+  },
   {
    "instance": "s12_t1049",
    "variant": "single",
@@ -8768,5 +8786,5 @@
    "issue": 2
   }
  ],
- "updated": "2027-01-02T07:46:35Z"
+ "updated": "2027-01-02T07:46:40Z"
 }
