@@ -622,7 +622,7 @@ The file format is described in [`solutions/README.md`](../solutions/README.md).
 <td><code>s9_t946</code></td>
 <td align="right">5,564,229</td>
 <td align="right">5,572,249</td>
-<td align="right">5,578,560</td>
+<td align="right">5,578,200</td>
 <td align="right">0.11</td>
 <td align="right">97</td>
 <td align="right">5,256,955</td>
