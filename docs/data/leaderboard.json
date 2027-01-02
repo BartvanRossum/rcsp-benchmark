@@ -2085,15 +2085,17 @@
    "single": {
     "root_lb": 8496623,
     "best_lb": 8502321,
-    "best_ub": 8553120,
-    "gap": 0.59,
+    "best_ub": 8548320,
+    "gap": 0.54,
     "duties": 144,
     "holder": {
-     "name": "erwin-abbink-ns",
-     "github": "erwin-abbink-ns"
+     "name": "Kristiyan Andreev",
+     "github": "KrisA20",
+     "affiliation": "Bespokeworks",
+     "method": "Large neighbourhood search, started from the listed solution or from solutions of our own: 20 to 60 related duties are freed and solved again by exact column generation (break-arc dynamic programming), enumeration of all duties inside the gap and CP-SAT. HiGHS and OR-Tools, on a cloud machine."
     },
-    "date": "2026-11-07T15:34:17Z",
-    "issue": 306
+    "date": "2027-01-02T15:31:45Z",
+    "issue": 388
    },
    "multi": {
     "root_lb": 7623706,
@@ -3452,6 +3454,22 @@
   }
  ],
  "history": [
+  {
+   "instance": "s12_t1482",
+   "variant": "single",
+   "previous_ub": 8553120,
+   "new_ub": 8548320,
+   "best_lb": 8502321,
+   "duties": 144,
+   "holder": {
+    "name": "Kristiyan Andreev",
+    "github": "KrisA20",
+    "affiliation": "Bespokeworks",
+    "method": "Large neighbourhood search, started from the listed solution or from solutions of our own: 20 to 60 related duties are freed and solved again by exact column generation (break-arc dynamic programming), enumeration of all duties inside the gap and CP-SAT. HiGHS and OR-Tools, on a cloud machine."
+   },
+   "date": "2027-01-02T15:31:45Z",
+   "issue": 388
+  },
   {
    "instance": "s14_t1755",
    "variant": "single",
@@ -9113,5 +9131,5 @@
    "issue": 2
   }
  ],
- "updated": "2027-01-02T15:31:42Z"
+ "updated": "2027-01-02T15:31:45Z"
 }
