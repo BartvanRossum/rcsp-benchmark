@@ -692,7 +692,7 @@ The file format is described in [`solutions/README.md`](../solutions/README.md).
 <td align="right">97</td>
 <td align="right">5,161,683</td>
 <td align="right">5,165,267</td>
-<td align="right">5,182,380</td>
+<td align="right">5,182,140</td>
 <td align="right">0.33</td>
 <td align="right">89</td>
 </tr>
