@@ -2908,15 +2908,16 @@
    "single": {
     "root_lb": 14742098,
     "best_lb": 14748939,
-    "best_ub": 14893140,
-    "gap": 0.97,
+    "best_ub": 14892600,
+    "gap": 0.96,
     "duties": 255,
     "holder": {
-     "name": "erwin-abbink-ns",
-     "github": "erwin-abbink-ns"
+     "name": "Mustafa Toker",
+     "github": "7mtoker",
+     "method": "AI-assisted large neighbourhood search from the dashboard solution by erwin-abbink-ns (#303). Reoptimized 46 duties with break-arc pricing, column generation and HiGHS. Cost 14892600."
     },
-    "date": "2026-11-07T15:32:40Z",
-    "issue": 303
+    "date": "2027-01-02T10:29:09Z",
+    "issue": 375
    },
    "multi": {
     "root_lb": 12606446,
@@ -3430,6 +3431,21 @@
   }
  ],
  "history": [
+  {
+   "instance": "s17_t2242",
+   "variant": "single",
+   "previous_ub": 14893140,
+   "new_ub": 14892600,
+   "best_lb": 14748939,
+   "duties": 255,
+   "holder": {
+    "name": "Mustafa Toker",
+    "github": "7mtoker",
+    "method": "AI-assisted large neighbourhood search from the dashboard solution by erwin-abbink-ns (#303). Reoptimized 46 duties with break-arc pricing, column generation and HiGHS. Cost 14892600."
+   },
+   "date": "2027-01-02T10:29:09Z",
+   "issue": 375
+  },
   {
    "instance": "s8_t628",
    "variant": "single",
@@ -8820,5 +8836,5 @@
    "issue": 2
   }
  ],
- "updated": "2027-01-02T07:46:44Z"
+ "updated": "2027-01-02T10:29:09Z"
 }
