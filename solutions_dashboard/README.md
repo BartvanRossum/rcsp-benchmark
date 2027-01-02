@@ -947,8 +947,8 @@ The file format is described in [`solutions/README.md`](../solutions/README.md).
 <td><code>s14_t1755</code></td>
 <td align="right">10,283,388</td>
 <td align="right">10,289,863</td>
-<td align="right">10,342,260</td>
-<td align="right">0.51</td>
+<td align="right">10,336,920</td>
+<td align="right">0.46</td>
 <td align="right">176</td>
 <td align="right">9,408,259</td>
 <td align="right">9,409,947</td>
