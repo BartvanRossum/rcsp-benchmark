@@ -1277,8 +1277,8 @@ The file format is described in [`solutions/README.md`](../solutions/README.md).
 <td align="right">270</td>
 <td align="right">14,476,229</td>
 <td align="right">14,477,151</td>
-<td align="right">14,524,620</td>
-<td align="right">0.33</td>
+<td align="right">14,523,900</td>
+<td align="right">0.32</td>
 <td align="right">258</td>
 </tr>
 <tr>
