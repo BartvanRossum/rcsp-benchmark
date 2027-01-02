@@ -731,8 +731,8 @@ The file format is described in [`solutions/README.md`](../solutions/README.md).
 <td align="right">112</td>
 <td align="right">5,804,036</td>
 <td align="right">5,806,832</td>
-<td align="right">5,824,980</td>
-<td align="right">0.31</td>
+<td align="right">5,823,060</td>
+<td align="right">0.28</td>
 <td align="right">103</td>
 </tr>
 <tr>
