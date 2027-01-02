@@ -1471,17 +1471,17 @@
    "single": {
     "root_lb": 5253048,
     "best_lb": 5265660,
-    "best_ub": 5279940,
-    "gap": 0.27,
+    "best_ub": 5278260,
+    "gap": 0.24,
     "duties": 91,
     "holder": {
-     "name": "NirnayAI",
-     "github": "AmanNirnay",
-     "affiliation": "NirnayAI Solutions, India",
-     "method": "Column generation on the set covering model with exact labelling pricing and a diving heuristic; then a large neighbourhood search: part of the duties is freed and solved again by column generation and by an integer programme over reduced-cost-filtered columns. Open-source HiGHS, on a laptop."
+     "name": "Kristiyan Andreev",
+     "github": "KrisA20",
+     "affiliation": "Bespokeworks",
+     "method": "Large neighbourhood search, started from the listed solution or from solutions of our own: 20 to 60 related duties are freed and solved again by exact column generation (break-arc dynamic programming), enumeration of all duties inside the gap and CP-SAT. HiGHS and OR-Tools, on a cloud machine."
     },
-    "date": "2026-12-19T04:33:30Z",
-    "issue": 344
+    "date": "2027-01-02T15:32:49Z",
+    "issue": 404
    },
    "multi": {
     "root_lb": 4904474,
@@ -3470,6 +3470,22 @@
   }
  ],
  "history": [
+  {
+   "instance": "s8_t872",
+   "variant": "single",
+   "previous_ub": 5279940,
+   "new_ub": 5278260,
+   "best_lb": 5265660,
+   "duties": 91,
+   "holder": {
+    "name": "Kristiyan Andreev",
+    "github": "KrisA20",
+    "affiliation": "Bespokeworks",
+    "method": "Large neighbourhood search, started from the listed solution or from solutions of our own: 20 to 60 related duties are freed and solved again by exact column generation (break-arc dynamic programming), enumeration of all duties inside the gap and CP-SAT. HiGHS and OR-Tools, on a cloud machine."
+   },
+   "date": "2027-01-02T15:32:49Z",
+   "issue": 404
+  },
   {
    "instance": "s8_t734",
    "variant": "single",
@@ -9307,5 +9323,5 @@
    "issue": 2
   }
  ],
- "updated": "2027-01-02T15:32:44Z"
+ "updated": "2027-01-02T15:32:49Z"
 }
